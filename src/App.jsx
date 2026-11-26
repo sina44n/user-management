@@ -1,16 +1,14 @@
 
 import { Routes, Route, Navigate } from 'react-router-dom'
-import Register from './pages/Register'
-import Login from './pages/Login'
-import Profile from './pages/Profile'
-import EditProfile from './pages/EditProfile'
-import ChangePassword from './pages/ChangePassword'
+import Register from './Pages/Register'
+import Login from './Pages/Login'
+import Profile from './Pages/Profile'
+import EditProfile from './Pages/EditProfile'
+import ChangePassword from './Pages/ChangePassword'
 import AdminRoute from './AdminRoute'
 import AdminDashboard from './Pages1/AdminDashboard'
 import AdminUsers from './Pages1/AdminUsers'
 import UserDetails from './Pages1/UserDetails'
-
-
 
 
 
@@ -32,10 +30,11 @@ function App() {
       <Route element={<AdminRoute />}>
         <Route path="/admin" element={<AdminDashboard />} />
         <Route path="/admin/users" element={<AdminUsers />} />
-        <Route path="/admin/users/:id" element={<UserDetails />}/>
+        <Route path="/admin/users/:id" element={<UserDetails />} />
       </Route>
 
 
+      
     </Routes>
   )
 }
