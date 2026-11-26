@@ -4,7 +4,7 @@ import axios from 'axios'
 
 
 
-const API_URL = 'http://localhost:5000/users'
+const API_URL ='https://user-management-api-iwi6.onrender.com/users'
 
 // Register
 export const registerUser = createAsyncThunk('auth/register',async (userData,thunkAPI) => {

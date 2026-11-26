@@ -4,7 +4,7 @@ import axios from 'axios'
 
 
 
-const API_URL = 'http://localhost:5000/users'
+const API_URL = 'https://user-management-api-iwi6.onrender.com/users'
 
 // Get all users
 export const getUsers = createAsyncThunk(
